@@ -1,0 +1,25 @@
+{
+    "name": "bun-image-classifier",
+    "version": "1.0.0",
+    "description": "Strict TypeScript image classifier using Bun, Sharp, and OpenCV",
+    "main": "src/index.ts",
+    "scripts": {
+        "start": "bun src/index.ts",
+        "test": "bun test"
+    },
+    "dependencies": {
+        "@techstark/opencv-js": "^4.12.0-release.1",
+        "commander": "^14.0.3",
+        "consola": "^3.4.2",
+        "csv-stringify": "^6.6.0",
+        "sharp": "^0.34.5"
+    },
+    "devDependencies": {
+        "bun-types": "latest",
+        "@types/node": "^20.11.0",
+        "@types/bun": "latest"
+    },
+    "peerDependencies": {
+        "typescript": "^5.0.0"
+    }
+}
